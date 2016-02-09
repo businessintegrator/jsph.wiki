@@ -6,7 +6,7 @@ In this version jsph id and password are not mandatory.
 Netbeans IDE 7.2 is recommended for developement.
 
 Download links
-http://ovh.to/Z4eoLaV Solaris
-http://ovh.to/T8NV3nv Windows Xp
-http://ovh.to/2u4hRhj Windows 
-http://ovh.to/GQbvHw4 Linux
+* http://ovh.to/Z4eoLaV Solaris
+* http://ovh.to/T8NV3nv Windows Xp
+* http://ovh.to/2u4hRhj Windows 
+* http://ovh.to/GQbvHw4 Linux
