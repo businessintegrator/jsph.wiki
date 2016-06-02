@@ -5,8 +5,7 @@ JSPH is a open source software that help building argumentations on french court
 In this version jsph id and password are not mandatory.
 Netbeans IDE 7.2 is recommended for developement.
 
-Download links
-* http://ovh.to/Z4eoLaV Solaris
-* http://ovh.to/T8NV3nv Windows Xp
-* http://ovh.to/2u4hRhj Windows 
-* http://ovh.to/GQbvHw4 Linux
+Download links are maintaned monthly  on the http://jsph.fr/ or 
+http://businessintegrator.fr/wp/telechargements/ page
+
+
